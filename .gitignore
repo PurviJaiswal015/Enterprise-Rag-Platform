@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data
+data/raw/
+data/processed/
+qdrant_storage/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
