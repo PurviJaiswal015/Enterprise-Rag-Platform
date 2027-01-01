@@ -17,4 +17,8 @@ pip install pymupdf python-docx
 pip install sentence-transformers qdrant-client
 pip install streamlit
 
+day 2 
+python -m pip install openai python-dotenv tiktoken numpy
+                or
+pip install google-genai python-dotenv      # now we use GEMINI
 

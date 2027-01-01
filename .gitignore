@@ -1,6 +1,7 @@
 # Virtual environment
 .venv/
 venv/
+.venv312/
 
 # Environment variables
 .env
